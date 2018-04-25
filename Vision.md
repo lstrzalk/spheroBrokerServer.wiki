@@ -1,4 +1,3 @@
-We have to make component usable with parent application. So, this part should be written in java. 
 Component responsibilities:
 # Component part
 1. Render UI Controller
