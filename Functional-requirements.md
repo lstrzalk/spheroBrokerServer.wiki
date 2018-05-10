@@ -9,6 +9,5 @@
 * by joystick 
 * by smartphone accelerometer
 5. Switching between controlling methods
-6. Provide communication between proxy server and main server
 7. Inform proxy server about winner change
 8. Inform user about losing control and change game.
