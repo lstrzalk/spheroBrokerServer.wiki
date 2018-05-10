@@ -4,7 +4,7 @@
 * right
 * back
 2. Control access to robot by filtering control requests
-3. Provide robot controller, predefined commands
+3. Provide robot controller, predefined commands like go forward for 1 sec.
 4. Provide additional ways to control robot:
 * by joystick 
 * by smartphone accelerometer
