@@ -1,11 +1,1 @@
-Component responsibilities:
-# Component part
-1. Render UI Controller
-2. Listen for messages from the server about a new winner
-3. Queue short task for the robot
-4. Disconnect the previous winner, delete tasks from the queue and connect the new player every time the winner changes
-# Proxy part
-1. Should pass requests from UI Controller to Sphero Robot
-# UI Controller
-1. GUI for robot commands
-2. Display message about winner change before disconnecting
+User with the highest score after winning game will be redirected to sphero controller. After page load, component will send request to get user data from server and second request to tell proxy server new winner login. After that, user will send commands by socket to proxy server. When new user reaches highest score, the initial message with new winner login will be sent to proxy server. Old winner will receive information about winner change and will be redirected to new game with result 0.
