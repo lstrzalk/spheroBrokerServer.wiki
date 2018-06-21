@@ -1,0 +1,1 @@
+Proxy app - just build with gradle and run on phone. On the screen will be an IP address on which the app listenes for incoming commands. This address needs to be passed into component part of the app.
